@@ -1,0 +1,248 @@
+[
+  {
+    "title": "Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems.",
+    "url": "https://arxiv.org/abs/2602.15382",
+    "authors": "Xiaoze Liu#, Ruowang Zhang#, Weichen Yu, Siheng Xiong, Liu He, Feijie Wu, Hoin Jung, Matt Fredrikson, Xiaoqian Wang, Jing Gao",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "year": "2027",
+    "conference": "https://iclr.cc/Conferences/2027",
+    "blog": "/blog/vision-wormhole/",
+    "code": "https://github.com/xz-liu/heterogeneous-latent-mas",
+    "art": "vision"
+  },
+  {
+    "title": "Do Proactive Agents Need an LLM to Decide When to Act?",
+    "url": "https://arxiv.org/abs/2605.30152",
+    "authors": "Xiaoze Liu, Ruowang Zhang, Amir H. Abdi, Michel Galley, Zhikai Chen, Siheng Xiong, Xiaoqian Wang, Jing Gao",
+    "venue": "Preprint",
+    "year": "2026",
+    "blog": "/blog/knowledge-graphs/",
+    "art": "proactive",
+    "code": "https://github.com/xz-liu/tgl"
+  },
+  {
+    "title": "Experience Sharing in Mutual Reinforcement Learning for Heterogeneous Language Models.",
+    "url": "https://arxiv.org/abs/2605.07244",
+    "authors": "Xiaoze Liu, Dhananjay Ram, Yuting Zhang, Zhaoyang Zhang, Wei Xia, Stefano Soatto",
+    "venue": "Preprint",
+    "year": "2026",
+    "blog": "/blog/mutual-rl/",
+    "art": "mutual"
+  },
+  {
+    "title": "When the Same Coefficients Reach Different Places: Asymmetric Realizability in Transplanting Tokenizers across Large Language Models.",
+    "url": "https://arxiv.org/abs/2601.00065",
+    "authors": "Xiaoze Liu, Weichen Yu, Matt Fredrikson, Xiaoqian Wang, Jing Gao",
+    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)",
+    "year": "2026",
+    "blog": "/blog/tokenforge/",
+    "art": "token",
+    "code": "https://github.com/xz-liu/tokenforge"
+  },
+  {
+    "title": "Proto-OKN NIKG: A Neural-Symbolic Knowledge Warehouse for Neighborhood Information.",
+    "url": "https://bigdataieee.org/BigData2026/",
+    "authors": "Yi-Hsiang Chang, Xiaoze Liu, Yi-Chung Chen, Wentao Chen, Xiaochen Wang, Junyu Luo, Sipeng Zhang, Tianle Wang, Zilong Wang, Jingbo Shang, Fenglong Ma, Daniel C. Semenza, Jing Gao",
+    "venue": "The 2026 IEEE International Conference on Big Data (IEEE BigData), System Demonstration",
+    "year": "2026",
+    "conference": "https://bigdataieee.org/BigData2026/",
+    "award": "Best Demo Paper Award",
+    "code": "https://github.com/seanchang-purdue/okn",
+    "codeLabel": "Demo code"
+  },
+  {
+    "title": "Multi-Rollout On-Policy Distillation via Peer Successes and Failures.",
+    "url": "https://arxiv.org/abs/2605.12652",
+    "authors": "Weichen Yu, Xiaomin Li, Yizhou Zhao, Xiaoze Liu, Ruowang Zhang, Haixin Wang, Yinyi Luo, Chen Henry Wu, Gaurav Mittal, Matt Fredrikson, Yu Hu",
+    "venue": "International Conference on Machine Learning (ICML) RLxF Workshop",
+    "year": "2026",
+    "conference": "https://sites.google.com/view/rlxf-icml2026",
+    "code": "https://github.com/viviable/mopd_code"
+  },
+  {
+    "title": "Can Language Models Learn to Reject Their Own Bad Reasoning Steps?",
+    "url": "https://arxiv.org/abs/2610.05976",
+    "authors": "Siheng Xiong, Xiaoze Liu, Yiqiao Jin, Xiaoqian Wang, Jing Gao",
+    "venue": "Preprint",
+    "year": "2026"
+  },
+  {
+    "title": "OpenRFM: Dissecting Relational In-Context Learning.",
+    "url": "https://arxiv.org/abs/2606.04320",
+    "authors": "Zhikai Chen#, Junyu Yin#, Jialiang Gu#, Siheng Xiong, Xiaoze Liu, Ruowang Zhang, Keren Zhou, Kai Guo",
+    "venue": "Preprint",
+    "year": "2026",
+    "code": "https://github.com/Quant-Spirit/openrfm"
+  },
+  {
+    "title": "Exploring Cross-Scenario Generality of Agentic Memory Systems: Diagnostics and a Strong Baseline.",
+    "url": "https://arxiv.org/abs/2606.04315",
+    "authors": "Zhikai Chen#, Jialiang Gu#, Junyu Yin#, Xianxuan Long, Shenglai Zeng, Xiaoze Liu, Kai Guo, Keren Zhou, Jiliang Tang",
+    "venue": "AACL-IJCNLP",
+    "year": "2026",
+    "code": "https://github.com/CurryTang/memory-camera-ready"
+  },
+  {
+    "title": "DLLG: Dynamic Logit-Level Gating of LLM Experts.",
+    "url": "https://arxiv.org/abs/2606.04378",
+    "authors": "Bingnan Li, Zhaoyang Zhang, Xiaoze Liu, Yantao Shen, Shuli Jiang, Shuo Yang, Wei Xia, Zhuowen Tu, Stefano Soatto",
+    "venue": "Preprint",
+    "year": "2026"
+  },
+  {
+    "title": "Survey on Factuality in Large Language Models.",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3742420",
+    "authors": "Cunxiang Wang#, Xiaoze Liu#, Yuanhao Yue#, Qipeng Guo, Xiangkun Hu, Xiangru Tang, Tianhang Zhang, Cheng Jiayang, Yunzhi Yao, Xuming Hu, Zehan Qi, Wenyang Gao, Yidong Wang, Linyi Yang, Jindong Wang, Xing Xie, Zheng Zhang, Yue Zhang",
+    "venue": "ACM Computing Surveys",
+    "year": "2025",
+    "resources": "https://github.com/wangcunxiang/LLM-Factuality-Survey"
+  },
+  {
+    "title": "SUV: Scalable Large Language Model Copyright Compliance with Regularized Selective Unlearning.",
+    "url": "https://arxiv.org/abs/2503.22948",
+    "authors": "Tianyang Xu#, Xiaoze Liu#, Feijie Wu, Xiaoqian Wang, Jing Gao",
+    "venue": "The 2025 Conference on Language Modeling (COLM)",
+    "year": "2025",
+    "blog": "/blog/copyright-notes/",
+    "art": "suv",
+    "code": "https://github.com/xz-liu/SUV"
+  },
+  {
+    "title": "CausalEval: Towards Better Causal Reasoning in Language Models.",
+    "url": "https://aclanthology.org/2025.naacl-long.622/",
+    "authors": "Longxuan Yu, Delin Chen, Siheng Xiong, Qingyang Wu, Dawei Li, Zhikai Chen, Xiaoze Liu, Liangming Pan",
+    "venue": "The 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)",
+    "year": "2025",
+    "code": "https://github.com/chendl02/Awesome-LLM-Causal-Reasoning"
+  },
+  {
+    "title": "Knowledge Graphs for Multi-Modal Learning: Survey and Perspective.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1566253525001976",
+    "authors": "Zhuo Chen, Yichi Zhang, Yin Fang, Yuxia Geng, Lingbing Guo, Jiaoyan Chen, Xiaoze Liu, Jeff Z. Pan, Ningyu Zhang, Huajun Chen, Wen Zhang",
+    "venue": "Information Fusion",
+    "year": "2025",
+    "resources": "https://github.com/zjukg/KG-MM-Survey"
+  },
+  {
+    "title": "Towards Federated RLHF with Aggregated Client Preference for LLMs.",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/124dde499d62b58e97e42a45b26d7369-Abstract-Conference.html",
+    "authors": "Feijie Wu, Xiaoze Liu, Haoyu Wang, Xingchen Wang, Lu Su, Jing Gao",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "year": "2025",
+    "code": "https://github.com/HarliWu/FedBiscuit"
+  },
+  {
+    "title": "SHIELD: Evaluation and Defense Strategies for Copyright Compliance in LLM Text Generation.",
+    "url": "https://aclanthology.org/2024.emnlp-main.98/",
+    "authors": "Xiaoze Liu#, Ting Sun#, Tianyang Xu, Feijie Wu, Cunxiang Wang, Xiaoqian Wang, Jing Gao",
+    "venue": "The 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": "2024",
+    "blog": "/blog/copyright-notes/",
+    "homeUrl": "https://arxiv.org/abs/2406.12975",
+    "art": "shield",
+    "code": "https://github.com/xz-liu/SHIELD"
+  },
+  {
+    "title": "Evaluating the Factuality of Large Language Models Using Large-Scale Knowledge Graphs.",
+    "url": "https://arxiv.org/abs/2404.00942",
+    "authors": "Xiaoze Liu, Feijie Wu, Tianyang Xu, Zhuo Chen, Yichi Zhang, Xiaoqian Wang, Jing Gao",
+    "venue": "Bulletin of the Technical Committee on Data Engineering",
+    "conference": "https://tc.computer.org/tcde/bulletin/",
+    "year": "2024",
+    "code": "https://github.com/xz-liu/GraphEval"
+  },
+  {
+    "title": "SaySelf: Teaching LLMs to Express Confidence with Self-Reflective Rationales.",
+    "url": "https://aclanthology.org/2024.emnlp-main.343/",
+    "authors": "Tianyang Xu, Shujin Wu, Shizhe Diao, Xiaoze Liu, Xingyao Wang, Yangyi Chen, Jing Gao",
+    "venue": "The 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": "2024",
+    "code": "https://github.com/tianyang-x/SaySelf"
+  },
+  {
+    "title": "MultiEM: Efficient and Effective Unsupervised Multi-Table Entity Matching.",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10598123/",
+    "authors": "Xiaocan Zeng, Pengfei Wang, Yuren Mao, Lu Chen, Xiaoze Liu, Yunjun Gao",
+    "venue": "The 40th IEEE International Conference on Data Engineering (ICDE)",
+    "year": "2024",
+    "code": "https://github.com/ZJU-DAILY/MultiEM"
+  },
+  {
+    "title": "Distributed Representations of Entities in Open-World Knowledge Graphs.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S095070512400217X",
+    "authors": "Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yichi Zhang, Zequn Sun, Zhongpu Bo, Yin Fang, Xiaoze Liu, Huajun Chen, Wen Zhang",
+    "venue": "Knowledge-Based Systems",
+    "year": "2024",
+    "code": "https://github.com/guolingbing/Decentralized-Attention-Network"
+  },
+  {
+    "title": "Unsupervised Entity Alignment for Temporal Knowledge Graphs.",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3543507.3583381",
+    "authors": "Xiaoze Liu, Junyang Wu, Tianyi Li, Lu Chen, Yunjun Gao",
+    "venue": "The ACM Web Conference (WWW)",
+    "year": "2023",
+    "code": "https://github.com/ZJU-DAILY/DualMatch"
+  },
+  {
+    "title": "Universal Multi-Modal Entity Alignment via Iteratively Fusing Modality Similarity Paths.",
+    "url": "https://arxiv.org/abs/2310.05364",
+    "authors": "Bolin Zhu, Xiaoze Liu, Xin Mao, Zhuo Chen, Lingbing Guo, Tao Gui, Qi Zhang",
+    "venue": "Preprint",
+    "year": "2023",
+    "code": "https://github.com/blzhu0823/PathFusion"
+  },
+  {
+    "title": "Real-Time Workload Pattern Analysis for Large-Scale Cloud Databases.",
+    "url": "https://arxiv.org/abs/2307.02626",
+    "authors": "Jiaqi Wang, Tianyi Li, Anni Wang, Xiaoze Liu, Lu Chen, Jie Chen, Jianye Liu, Junyang Wu, Feifei Li, Yunjun Gao",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": "2023"
+  },
+  {
+    "title": "Quiver: Supporting GPUs for Low-Latency, High-Throughput GNN Serving with Workload Awareness.",
+    "url": "https://arxiv.org/abs/2305.10863",
+    "authors": "Zeyuan Tan, Xiulong Yuan, Congjie He, Man-Kit Sit, Guo Li, Xiaoze Liu, Baole Ai, Kai Zeng, Peter Pietzuch, Luo Mai",
+    "venue": "Preprint",
+    "year": "2023",
+    "code": "https://github.com/quiver-team/torch-quiver"
+  },
+  {
+    "title": "ClusterEA: Scalable Entity Alignment with Stochastic Training and Normalized Mini-Batch Similarities.",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3534678.3539331",
+    "authors": "Yunjun Gao#, Xiaoze Liu#, Junyang Wu, Tianyi Li, Pengfei Wang, Lu Chen",
+    "venue": "The 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "year": "2022",
+    "code": "https://github.com/ZJU-DAILY/ClusterEA"
+  },
+  {
+    "title": "PinSQL: Pinpoint Root Cause SQLs to Resolve Performance Issues in Cloud Databases.",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9835371/",
+    "authors": "Xiaoze Liu, Zheng Yin, Chao Zhao, Congcong Ge, Lu Chen, Yunjun Gao, Dimeng Li, Ziting Wang, Gaozhong Liang, Jian Tan, Feifei Li",
+    "venue": "The 38th IEEE International Conference on Data Engineering (ICDE)",
+    "year": "2022"
+  },
+  {
+    "title": "CollaborEM: A Self-Supervised Entity Matching Framework Using Multi-Features Collaboration.",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9647870/",
+    "authors": "Congcong Ge, Pengfei Wang, Lu Chen, Xiaoze Liu, Baihua Zheng, Yunjun Gao",
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "year": "2021",
+    "code": "https://github.com/ZJU-DAILY/CollaborEM"
+  },
+  {
+    "title": "LargeEA: Aligning Entities for Large-Scale Knowledge Graphs.",
+    "url": "https://arxiv.org/abs/2108.05211",
+    "authors": "Congcong Ge, Xiaoze Liu, Lu Chen, Baihua Zheng, Yunjun Gao",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": "2021",
+    "code": "https://github.com/ZJU-DAILY/LargeEA"
+  },
+  {
+    "title": "Make It Easy: An Effective End-to-End Entity Alignment Framework.",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3404835.3462870",
+    "authors": "Congcong Ge, Xiaoze Liu, Lu Chen, Baihua Zheng, Yunjun Gao",
+    "venue": "The 44th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "year": "2021",
+    "code": "https://github.com/ZJU-DAILY/EASY"
+  }
+]
