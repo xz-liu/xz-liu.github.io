@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="proactive-bg" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#e6f6f1" />
+      <stop offset="1" stop-color="#e5f3fb" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="140" fill="url(#proactive-bg)" />
+  <path d="M17 108H213l-5-4m5 4-5 4" stroke="#80b3ad" stroke-width="1.5" fill="none" />
+  <circle cx="29" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <circle cx="56" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <circle cx="83" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <circle cx="110" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <circle cx="137" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <circle cx="164" cy="108" r="3" fill="#209f89" stroke="#fff" stroke-width="1" />
+  <circle cx="191" cy="108" r="3" fill="#98bdbb" stroke="#fff" stroke-width="1" />
+  <g class="window-card">
+    <g transform="translate(19 41)">
+      <rect x="0" y="3" width="49" height="37" rx="5" fill="#bdd8d6" stroke="none" stroke-width="1" />
+      <rect x="0" y="0" width="49" height="37" rx="5" fill="#fff" stroke="#6796b4" stroke-width="1.4" />
+      <path d="M1 9h47" stroke="#6796b4" stroke-width="1.1" fill="none" />
+      <circle cx="5" cy="4.6" r="1.18" fill="#6796b4" stroke="none" stroke-width="1" />
+      <circle cx="9.5" cy="4.6" r="1.18" fill="#6796b4" stroke="none" stroke-width="1" />
+      <circle cx="14" cy="4.6" r="1.18" fill="#6796b4" stroke="none" stroke-width="1" />
+      <path d="M13 17h23v14H13zM13 17l11.5 8L36 17" stroke="#699ac1" stroke-width="1.5" fill="#ebf5ff" />
+    </g>
+  </g>
+  <g class="window-card">
+    <g transform="translate(61 27)">
+      <rect x="0" y="3" width="49" height="37" rx="5" fill="#bdd8d6" stroke="none" stroke-width="1" />
+      <rect x="0" y="0" width="49" height="37" rx="5" fill="#fff" stroke="#5289b2" stroke-width="1.4" />
+      <path d="M1 9h47" stroke="#5289b2" stroke-width="1.1" fill="none" />
+      <circle cx="5" cy="4.6" r="1.18" fill="#5289b2" stroke="none" stroke-width="1" />
+      <circle cx="9.5" cy="4.6" r="1.18" fill="#5289b2" stroke="none" stroke-width="1" />
+      <circle cx="14" cy="4.6" r="1.18" fill="#5289b2" stroke="none" stroke-width="1" />
+      <path d="M12 17h18m-18 5h26m-26 5h21" stroke="#7ca8cb" stroke-width="2" fill="none" />
+    </g>
+  </g>
+  <g class="window-card">
+    <g transform="translate(94 54)">
+      <rect x="0" y="3" width="49" height="37" rx="5" fill="#bdd8d6" stroke="none" stroke-width="1" />
+      <rect x="0" y="0" width="49" height="37" rx="5" fill="#fff" stroke="#188b80" stroke-width="1.4" />
+      <path d="M1 9h47" stroke="#188b80" stroke-width="1.1" fill="none" />
+      <circle cx="5" cy="4.6" r="1.18" fill="#188b80" stroke="none" stroke-width="1" />
+      <circle cx="9.5" cy="4.6" r="1.18" fill="#188b80" stroke="none" stroke-width="1" />
+      <circle cx="14" cy="4.6" r="1.18" fill="#188b80" stroke="none" stroke-width="1" />
+      <path d="M11 17h10l3 3h14v10H11z" stroke="#279689" stroke-width="1.4" fill="#cdf0e6" />
+    </g>
+  </g>
+  <path d="M47 82v11q0 5 5 5h66M86 68v15h6M118 91v15" stroke="#329889" stroke-width="1.3" fill="none" stroke-dasharray="3 4" class="thread" />
+  <path d="M142 72Q162 72 162 53h6m-4-4 4 4-4 4" stroke="#209f89" stroke-width="2" fill="none" />
+  <g class="reply">
+    <path d="M180 25h28q10 0 10 10v21q0 8-8 8h-18l-10 9v-9h-2q-8 0-8-8V33q0-8 8-8Z" stroke="#167d73" stroke-width="1.35" fill="#198d7e" />
+    <path d="M194 33 Q195 43 205 44Q195 45 194 55 Q193 45 183 44Q193 43 194 33Z" stroke="white" stroke-width="1" fill="white" class="spark" />
+    <path d="M207 32v7m-3.5-3.5h7" stroke="#acf3cd" stroke-width="1.6" fill="none" />
+  </g>
+  <circle cx="164" cy="108" r="6" fill="#1c9484" stroke="#fff" stroke-width="2" />
+  <path d="M164 101V80h15" stroke="#1c9484" stroke-width="1.4" fill="none" stroke-dasharray="2 3" />
+  <circle class="ripple" cx="164" cy="108" r="6" stroke="#188e80" stroke-width="2" fill="none" opacity="0" />
+  <path class="signal" d="M24 108H164V80H179" pathLength="100" stroke="#127b74" stroke-width="4.4" fill="none" opacity="0" stroke-dasharray="13 100" />
+  <circle class="event-dot" cx="29" cy="108" r="6.5" fill="#118977" stroke="white" stroke-width="2" opacity="0" />
+  <path class="rays" d="M194 16V8M217 21l6-6M224 37h8M170 18l-6-6" stroke="#208f80" stroke-width="3" fill="none" opacity="0" />
+</svg>
